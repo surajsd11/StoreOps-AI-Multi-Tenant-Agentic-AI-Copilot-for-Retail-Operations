@@ -1,0 +1,9 @@
+pyproject.toml
+app/__init__.py
+app/config.py
+app/db.py
+storeops_ai.egg-info/PKG-INFO
+storeops_ai.egg-info/SOURCES.txt
+storeops_ai.egg-info/dependency_links.txt
+storeops_ai.egg-info/requires.txt
+storeops_ai.egg-info/top_level.txt
